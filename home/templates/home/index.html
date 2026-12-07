@@ -1,0 +1,1011 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Awais Hussain - Business Analyst and Sales Executive. Explore my analytics, business and technology projects.">
+    <meta name="theme-color" content="#0b1020">
+
+    <title>Awais Hussain | Business Analyst & Sales Executive</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="{% static 'home/css/style.css' %}?v=13">
+
+    <!-- MAIN JAVASCRIPT -->
+    <script src="{% static 'home/js/main.js' %}" defer></script>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header class="site-header">
+
+    <nav class="navbar" aria-label="Main navigation">
+
+        <a href="#home" class="logo">
+            Awais<span>.</span>
+        </a>
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="nav-links">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Expertise</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+
+            <li>
+                <a href="#contact" class="nav-contact">
+                    Let's Talk <span>↗</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<main id="main">
+
+<!-- =========================
+     HERO SECTION
+========================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+
+        <div class="availability">
+            <span class="status-dot"></span>
+            BUSINESS ANALYTICS & BUSINESS DEVELOPMENT
+        </div>
+
+        <p class="eyebrow">HELLO, I'M AWAIS HUSSAIN</p>
+
+        <h1>
+            Turning data into
+            <span class="gradient-text">decisions.</span>
+            <br>
+            Turning ideas into
+            <span class="gradient-text">growth.</span>
+        </h1>
+
+        <h2>
+            Business Analyst
+            <span class="separator">/</span>
+            Sales Executive
+        </h2>
+
+        <p class="hero-description">
+            I combine business analytics, data-driven thinking and
+            client-focused communication to transform information
+            into meaningful business opportunities.
+        </p>
+
+        <div class="hero-actions">
+
+            <a href="#projects" class="button button-primary">
+                Explore My Work <span>↗</span>
+            </a>
+
+            <a href="#contact" class="button button-secondary">
+                Get In Touch
+            </a>
+
+            <a href="{% static 'home/files/Awais_Hussain_CV.pdf' %}"
+               class="button button-secondary"
+               download>
+                Download My CV <span>↓</span>
+            </a>
+
+        </div>
+
+        <div class="hero-social">
+
+            <span>CONNECT WITH ME</span>
+
+            <a href="https://www.linkedin.com/in/awais-hussain-991811274/"
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn ↗
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- HERO IMAGE -->
+
+    <div class="hero-visual">
+
+        <div class="image-decoration decoration-one"></div>
+        <div class="image-decoration decoration-two"></div>
+
+        <div class="profile-frame">
+
+            <img src="{% static 'home/images/profile.jpg' %}"
+                 alt="Portrait of Awais Hussain">
+
+        </div>
+
+        <div class="floating-card floating-top">
+
+            <span class="floating-icon">✳</span>
+
+            <div>
+                <strong>Data Driven</strong>
+                <small>Analytical mindset</small>
+            </div>
+
+        </div>
+
+        <div class="floating-card floating-bottom">
+
+            <span class="floating-icon">↗</span>
+
+            <div>
+                <strong>Business Focused</strong>
+                <small>Turning insights into action</small>
+            </div>
+
+        </div>
+
+        <div class="visual-caption">
+            <span>01 / 04</span>
+            <span>THE INTRODUCTION</span>
+        </div>
+
+    </div>
+
+    <a href="#about" class="scroll-indicator">
+        <span></span> SCROLL TO EXPLORE
+    </a>
+
+</section>
+
+
+<!-- =========================
+     QUICK HIGHLIGHTS
+========================= -->
+
+<section class="highlights">
+
+    <div class="highlight-item">
+
+        <span class="highlight-number">01</span>
+
+        <div>
+            <h3>Business Analytics</h3>
+            <p>Insight-driven thinking</p>
+        </div>
+
+    </div>
+
+    <div class="highlight-item">
+
+        <span class="highlight-number">02</span>
+
+        <div>
+            <h3>Data Analysis</h3>
+            <p>Turning data into clarity</p>
+        </div>
+
+    </div>
+
+    <div class="highlight-item">
+
+        <span class="highlight-number">03</span>
+
+        <div>
+            <h3>Sales & Growth</h3>
+            <p>Client-focused approach</p>
+        </div>
+
+    </div>
+
+    <div class="highlight-item">
+
+        <span class="highlight-number">04</span>
+
+        <div>
+            <h3>Problem Solving</h3>
+            <p>Practical solutions</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT SECTION
+========================= -->
+
+<section class="section about-section" id="about">
+
+    <div class="section-heading">
+
+        <p class="section-label">GET TO KNOW ME</p>
+
+        <h2>
+            Beyond the <span>numbers.</span>
+        </h2>
+
+        <p class="section-intro">
+            A little about my background, mindset and professional journey.
+        </p>
+
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-main">
+
+            <span class="small-tag">MY STORY</span>
+
+            <h3>
+                I believe good decisions
+                start with <span>good insights.</span>
+            </h3>
+
+            <p>
+                I am a Business Analytics student at the International
+                Islamic University Islamabad. I have an interest in
+                understanding business problems, analysing information
+                and finding opportunities for improvement.
+            </p>
+
+            <p>
+                Alongside my analytical interests, I work as a Sales
+                Executive at Cloudtek, where communication, relationship
+                building and understanding client needs are important
+                parts of my role.
+            </p>
+
+            <p>
+                My goal is to connect analytical thinking with
+                real-world business decisions and measurable value.
+            </p>
+
+            <a href="#contact" class="text-link">
+                Let's connect <span>↗</span>
+            </a>
+
+        </div>
+
+
+        <div class="about-details">
+
+            <div class="detail-card">
+
+                <span class="detail-icon">⌘</span>
+
+                <div>
+                    <small>EDUCATION</small>
+                    <h4>BS Business Analytics</h4>
+                    <p>International Islamic University Islamabad</p>
+                </div>
+
+            </div>
+
+            <div class="detail-card">
+
+                <span class="detail-icon">◈</span>
+
+                <div>
+                    <small>PROFESSIONAL ROLE</small>
+                    <h4>Sales Executive</h4>
+                    <p>Cloudtek · Islamabad</p>
+                </div>
+
+            </div>
+
+            <div class="detail-card">
+
+                <span class="detail-icon">◎</span>
+
+                <div>
+                    <small>AREAS OF INTEREST</small>
+                    <h4>Analytics & Business Growth</h4>
+                    <p>Data, strategy and communication</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SKILLS SECTION
+========================= -->
+
+<section class="section skills-section" id="skills">
+
+    <div class="section-heading">
+
+        <p class="section-label">WHAT I BRING</p>
+
+        <h2>
+            My professional <span>toolkit.</span>
+        </h2>
+
+        <p class="section-intro">
+            A combination of technical, analytical and interpersonal skills.
+        </p>
+
+    </div>
+
+    <div class="skills-grid">
+
+        <article class="skill-card">
+
+            <span class="skill-number">01</span>
+
+            <div class="skill-icon">▥</div>
+
+            <h3>Data Analytics</h3>
+
+            <p>
+                Exploring data, identifying patterns and developing useful insights.
+            </p>
+
+            <div class="skill-tags">
+                <span>Excel</span>
+                <span>SQL</span>
+                <span>Python</span>
+            </div>
+
+        </article>
+
+
+        <article class="skill-card">
+
+            <span class="skill-number">02</span>
+
+            <div class="skill-icon">◫</div>
+
+            <h3>Data Visualization</h3>
+
+            <p>
+                Presenting information through clear and meaningful dashboards.
+            </p>
+
+            <div class="skill-tags">
+                <span>Power BI</span>
+                <span>Tableau</span>
+                <span>Looker Studio</span>
+            </div>
+
+        </article>
+
+
+        <article class="skill-card">
+
+            <span class="skill-number">03</span>
+
+            <div class="skill-icon">↗</div>
+
+            <h3>Business Development</h3>
+
+            <p>
+                Supporting sales processes and building professional client relationships.
+            </p>
+
+            <div class="skill-tags">
+                <span>Sales</span>
+                <span>CRM</span>
+                <span>Communication</span>
+            </div>
+
+        </article>
+
+
+        <article class="skill-card">
+
+            <span class="skill-number">04</span>
+
+            <div class="skill-icon">⌘</div>
+
+            <h3>Web & Technology</h3>
+
+            <p>
+                Understanding digital products and building practical web solutions.
+            </p>
+
+            <div class="skill-tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>HTML/CSS</span>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     EXPERIENCE SECTION
+========================= -->
+
+<section class="section experience-section" id="experience">
+
+    <div class="section-heading">
+
+        <p class="section-label">MY JOURNEY</p>
+
+        <h2>
+            Experience & <span>education.</span>
+        </h2>
+
+        <p class="section-intro">
+            The experiences and learning that shape my professional journey.
+        </p>
+
+    </div>
+
+    <div class="timeline">
+
+        <article class="timeline-item">
+
+            <div class="timeline-marker"></div>
+
+            <div class="timeline-card">
+
+                <span class="timeline-date">
+                    DECEMBER 2024 — PRESENT
+                </span>
+
+                <h3>Sales Executive</h3>
+
+                <h4>Cloudtek · Islamabad</h4>
+
+                <ul>
+                    <li>Manage day-to-day communication with clients and internal teams.</li>
+                    <li>Coordinate client calls, meetings and follow-ups.</li>
+                    <li>Maintain sales pipeline information using Excel and Google Sheets.</li>
+                    <li>Prepare reports and presentations to support business activities.</li>
+                    <li>Coordinate with departments to support client requirements.</li>
+                </ul>
+
+            </div>
+
+        </article>
+
+
+        <article class="timeline-item">
+
+            <div class="timeline-marker"></div>
+
+            <div class="timeline-card">
+
+                <span class="timeline-date">ACADEMIC BACKGROUND</span>
+
+                <h3>BS Business Analytics</h3>
+
+                <h4>International Islamic University Islamabad</h4>
+
+                <p>
+                    Academic learning in business, analytics,
+                    data interpretation and decision-making.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PROJECTS SECTION
+========================= -->
+
+<section class="section projects-section" id="projects">
+
+    <div class="section-heading">
+
+        <p class="section-label">MY SELECTED WORK</p>
+
+        <h2>
+            Projects that turn
+            <span>ideas into impact.</span>
+        </h2>
+
+        <p class="section-intro">
+            A collection of academic and practical projects
+            focused on business analytics, data and technology.
+        </p>
+
+    </div>
+
+    <div class="projects-grid">
+
+
+        <!-- PROJECT 01 -->
+
+        <article class="project-card">
+
+            <div class="project-top">
+
+                <span class="project-category">
+                    01 / BUSINESS INTELLIGENCE
+                </span>
+
+                <span class="project-arrow">↗</span>
+
+            </div>
+
+            <div class="project-image">
+
+                <img
+                    src="{% static 'home/images/cybersecurity-dashboard.png' %}"
+                    alt="Cybersecurity analytics dashboard created using Power BI"
+                    loading="lazy">
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-type">DATA ANALYTICS</span>
+
+                <h3>Cybersecurity Analytics Dashboard</h3>
+
+                <p>
+                    A Power BI dashboard designed to explore business
+                    performance through customer, product, sales and
+                    support ticket data. It helps present information
+                    through meaningful visual reports.
+                </p>
+
+                <div class="project-tags">
+                    <span>Power BI</span>
+                    <span>Excel</span>
+                    <span>Data Analysis</span>
+                    <span>Dashboard</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 02 -->
+
+        <article class="project-card">
+
+            <div class="project-top">
+
+                <span class="project-category">
+                    02 / WEB DEVELOPMENT
+                </span>
+
+                <span class="project-arrow">↗</span>
+
+            </div>
+
+            <div class="project-image">
+
+                <img
+                    src="{% static 'home/images/fruit-ecommerce.png' %}"
+                    alt="Fruit and juice e-commerce website"
+                    loading="lazy">
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-type">WEB APPLICATION</span>
+
+                <h3>Fruit & Juice E-commerce Website</h3>
+
+                <p>
+                    A Django-based online shopping application featuring
+                    product categories, customer accounts, shopping cart
+                    and checkout functionality.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>SQLite</span>
+                    <span>Bootstrap</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 03 -->
+
+        <article class="project-card">
+
+            <div class="project-top">
+
+                <span class="project-category">
+                    03 / BUSINESS ANALYTICS
+                </span>
+
+                <span class="project-arrow">↗</span>
+
+            </div>
+
+            <div class="project-image">
+
+                <img
+                    src="{% static 'home/images/sales-analysis.png' %}"
+                    alt="Sales and business performance analysis report"
+                    loading="lazy">
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="project-type">BUSINESS PERFORMANCE</span>
+
+                <h3>Sales & Business Performance Analysis</h3>
+
+                <p>
+                    An analytical project focused on understanding
+                    sales performance, tracking key performance
+                    indicators and presenting business information
+                    through reports and visualizations.
+                </p>
+
+                <div class="project-tags">
+                    <span>Excel</span>
+                    <span>KPI Reporting</span>
+                    <span>Data Visualization</span>
+                    <span>Reporting</span>
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT SECTION
+     UPDATED DESIGN
+========================= -->
+
+<section class="section contact-section" id="contact">
+
+    <div class="section-heading">
+
+        <p class="section-label">GET IN TOUCH</p>
+
+        <h2>
+            Let's start a
+            <span>conversation.</span>
+        </h2>
+
+        <p class="section-intro">
+            Have an opportunity, project or question?
+            Feel free to contact me. I would be happy to hear from you.
+        </p>
+
+    </div>
+
+
+    <div class="contact-grid">
+
+        <!-- LEFT SIDE: CONTACT INFORMATION -->
+
+        <div class="contact-info-card">
+
+            <span class="small-tag">CONTACT INFORMATION</span>
+
+            <h3>
+                Let's connect and create something meaningful.
+            </h3>
+
+            <p class="contact-info-intro">
+                Whether you want to discuss business analytics,
+                data projects, sales opportunities or collaboration,
+                you can reach me through the details below.
+            </p>
+
+
+            <!-- EMAIL -->
+
+            <a class="contact-detail"
+               href="mailto:awaishunzai72@gmail.com">
+
+                <span class="contact-detail-icon">✉</span>
+
+                <span>
+                    <small>EMAIL ME</small>
+                    <strong>awaishunzai72@gmail.com</strong>
+                </span>
+
+            </a>
+
+
+            <!-- PHONE -->
+
+            <a class="contact-detail"
+               href="tel:+923705486876">
+
+                <span class="contact-detail-icon">☎</span>
+
+                <span>
+                    <small>CALL ME</small>
+                    <strong>+92 370 5486876</strong>
+                </span>
+
+            </a>
+
+
+            <!-- LOCATION -->
+
+            <div class="contact-detail">
+
+                <span class="contact-detail-icon">⌖</span>
+
+                <span>
+                    <small>LOCATION</small>
+                    <strong>Islamabad, Pakistan</strong>
+                </span>
+
+            </div>
+
+
+            <!-- SOCIAL LINKS -->
+
+            <div class="contact-social-links">
+
+                <a href="https://www.linkedin.com/in/awais-hussain-991811274/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+                <a href="https://github.com/Awais-hunzai"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE: CONTACT FORM -->
+
+        <div class="contact-form-card">
+
+            <span class="small-tag">SEND A MESSAGE</span>
+
+            <h3>Send me an email</h3>
+
+            <p>
+                Complete the form below and prepare an email
+                with your message.
+            </p>
+
+
+            <form id="contact-form">
+
+                <!-- NAME -->
+
+                <div class="form-group">
+
+                    <label for="contact-name">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="contact-name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required>
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="contact-email">
+                        Your Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="contact-email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required>
+
+                </div>
+
+
+                <!-- SUBJECT -->
+
+                <div class="form-group">
+
+                    <label for="contact-subject">
+                        Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        id="contact-subject"
+                        name="subject"
+                        placeholder="What would you like to discuss?"
+                        required>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+
+                <div class="form-group">
+
+                    <label for="contact-message">
+                        Your Message
+                    </label>
+
+                    <textarea
+                        id="contact-message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required></textarea>
+
+                </div>
+
+
+                <!-- SUBMIT BUTTON -->
+
+                <button type="submit"
+                        class="button button-primary contact-submit">
+
+                    Prepare Email <span>↗</span>
+
+                </button>
+
+
+                <p class="form-note">
+                    This form opens your default email application.
+                    Your message is not stored on this website.
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <a href="#home" class="footer-logo">
+        AW<span>.</span>
+    </a>
+
+    <p>Designed & developed with purpose.</p>
+
+    <p class="copyright">
+        © <span id="current-year"></span>
+        Awais Hussain. All rights reserved.
+    </p>
+
+    <a href="#home" class="back-top">
+        BACK TO TOP ↑
+    </a>
+
+</footer>
+
+
+<!-- =========================
+     CONTACT FORM JAVASCRIPT
+========================= -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const contactForm = document.getElementById("contact-form");
+
+    if (!contactForm) {
+        return;
+    }
+
+    contactForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("contact-name").value.trim();
+
+        const email = document.getElementById("contact-email").value.trim();
+
+        const subject = document.getElementById("contact-subject").value.trim();
+
+        const message = document.getElementById("contact-message").value.trim();
+
+
+        const body = [
+            "Name: " + name,
+            "Email: " + email,
+            "",
+            "Message:",
+            message
+        ].join("\n");
+
+
+        const mailto = "mailto:awaishunzai72@gmail.com"
+            + "?subject=" + encodeURIComponent(subject)
+            + "&body=" + encodeURIComponent(body);
+
+
+        window.location.href = mailto;
+
+    });
+
+});
+
+</script>
+
+
+</body>
+</html>
